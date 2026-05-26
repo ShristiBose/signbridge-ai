@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.onnx
+*.npy
+data/
+.env
+node_modules/
+.next/
+venv/
+.DS_Store
